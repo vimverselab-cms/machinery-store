@@ -1,0 +1,25 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Checkout",
+          "href": "/checkout",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Amir Machinery"
+}

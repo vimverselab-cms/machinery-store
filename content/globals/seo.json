@@ -1,0 +1,10 @@
+{
+  "siteName": "Amir Machinery",
+  "titleTemplate": "%s · Amir Machinery",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Amir Machinery",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

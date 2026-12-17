@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tractor illustration">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9b52"/>
+      <stop offset="1" stop-color="#dd4f07"/>
+    </linearGradient>
+    <linearGradient id="ts" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5c6773"/>
+      <stop offset="1" stop-color="#232a32"/>
+    </linearGradient>
+    <radialGradient id="tr" cx="0.35" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#8f99a4"/>
+      <stop offset="1" stop-color="#2b333b"/>
+    </radialGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b5e3ff"/>
+      <stop offset="1" stop-color="#2f729e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="264" rx="140" ry="15" fill="#000" opacity="0.35"/>
+  <circle cx="288" cy="204" r="60" fill="#0f1317" stroke="#333c46" stroke-width="11"/>
+  <circle cx="288" cy="204" r="33" fill="url(#tr)" stroke="#6a7480" stroke-width="3"/>
+  <circle cx="288" cy="204" r="8" fill="#0b0e11"/>
+  <path d="M288 176v56M260 204h56" stroke="#5b6672" stroke-width="3"/>
+  <circle cx="112" cy="228" r="34" fill="#0f1317" stroke="#333c46" stroke-width="8"/>
+  <circle cx="112" cy="228" r="15" fill="url(#tr)" stroke="#6a7480" stroke-width="3"/>
+  <path d="M112 214v28M98 228h28" stroke="#5b6672" stroke-width="2.5"/>
+  <path d="M232 204a56 56 0 0 1 112 0" fill="none" stroke="#39424c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M74 232a38 38 0 0 1 76 0" fill="none" stroke="#39424c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M92 208h206v30H92z" fill="#252d35"/>
+  <path d="M118 208v-20q0-20 20-20h72v40z" fill="url(#tb)"/>
+  <path d="M214 208V126q0-8 10-8h42q9 0 13 8l15 44v38z" fill="url(#tb)"/>
+  <path d="M226 132h42l10 36h-52z" fill="url(#tg)"/>
+  <rect x="132" y="134" width="10" height="42" rx="4" fill="url(#ts)"/>
+  <rect x="126" y="127" width="22" height="8" rx="4" fill="#4b5661"/>
+  <circle cx="128" cy="184" r="7" fill="#ffd36b"/>
+  <path d="M214 118h66" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="240" cy="92" r="4" fill="#f2a63b" opacity="0.5"/>
+  <circle cx="250" cy="78" r="6" fill="#f2a63b" opacity="0.3"/>
+  <circle cx="264" cy="62" r="8" fill="#f2a63b" opacity="0.18"/>
+</svg>

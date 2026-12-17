@@ -1,0 +1,353 @@
+{
+  "link1": {
+    "text": "Skip to products",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Amir Machinery",
+  "link2": {
+    "text": "Home",
+    "href": "#home",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Products",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Why Us",
+    "href": "#why-us",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "WhatsApp",
+  "text3": "0",
+  "link7": {
+    "text": "Home",
+    "href": "#home",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Categories",
+    "href": "#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Products",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Why Us",
+    "href": "#why-us",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Order on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Genuine machines · Verified warranty",
+  "text5": "Heavy-duty machines.",
+  "text6": "Honest local prices.",
+  "text7": "Tractors, generators, dynamos and engines — checked by our own workshop, warrantied, and delivered anywhere in Bangladesh. Pick your machine, confirm the order on WhatsApp.",
+  "link13": {
+    "text": "Browse Machines",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Order on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Genuine imports",
+  "text9": "Cash on delivery",
+  "text10": "All 64 districts",
+  "text11": "Best seller this month",
+  "image1": {
+    "src": "/assets/img/tractor.svg",
+    "alt": "Mahindra tractor",
+    "title": null,
+    "width": 400,
+    "height": 300,
+    "loading": "eager"
+  },
+  "text12": "Mahindra 575 DI",
+  "text13": "Tractor · 45 HP · Diesel",
+  "text14": "৳8.45L",
+  "text15": "45 HP",
+  "text16": "1 yr warranty",
+  "text17": "Nationwide delivery",
+  "text18": "Shop by machine",
+  "text19": "Six categories.",
+  "text20": "One trusted dealer.",
+  "text21": "Tap a category to filter the catalogue instantly.",
+  "text22": "In the showroom",
+  "text23": "Machines ready to",
+  "text24": "go to work.",
+  "text25": "Prices are in BDT and include a pre-delivery inspection. Stock is confirmed on WhatsApp before you pay.",
+  "text26": "Featured",
+  "text27": "Price: Low to High",
+  "text28": "Price: High to Low",
+  "text29": "Name A–Z",
+  "text30": "No machines match that search",
+  "text31": "Try another keyword or pick a different category.",
+  "text32": "Reset filters",
+  "text33": "Why buy from us",
+  "text34": "Machines are only half the deal.",
+  "text35": "Service is the rest.",
+  "text36": "100% genuine machines",
+  "text37": "Every unit comes from authorised importers with serial-checked paperwork — no rebuilt surprises.",
+  "text38": "Warranty on every engine",
+  "text39": "One-year service warranty on engines and alternators, backed by our own workshop team.",
+  "text40": "Fast nationwide delivery",
+  "text41": "Inside Dhaka next day, outside Dhaka in 2–4 days. Crated, insured and tracked.",
+  "text42": "Real after-sales support",
+  "text43": "Spare parts, break-in servicing and operator guidance from people who know the machines.",
+  "text44": "0",
+  "text45": "Machine models",
+  "text46": "0",
+  "text47": "In the trade",
+  "text48": "0",
+  "text49": "Machines delivered",
+  "text50": "0",
+  "text51": "Districts served",
+  "text52": "Buyer stories",
+  "text53": "Trusted in the field,",
+  "text54": "not just on paper.",
+  "text55": "The 575 DI arrived crated and ready to work. Price was better than my local dealer and the paperwork was clean.",
+  "text56": "RI",
+  "text57": "Rafiqul Islam",
+  "text58": "Bogura · Tractor buyer",
+  "text59": "Ordered a 25 kVA dynamo on WhatsApp and got it in Chattogram within two days. Exactly as described.",
+  "text60": "SA",
+  "text61": "Shahin Ahmed",
+  "text62": "Chattogram · Dynamo buyer",
+  "text63": "Their team walked me through the break-in service over the phone. Genuinely helpful people.",
+  "text64": "MB",
+  "text65": "Momena Begum",
+  "text66": "Rangpur · Tiller buyer",
+  "text67": "Fastest way to buy",
+  "text68": "Ready to put a machine to work?",
+  "text69": "Message us now — we will confirm stock, final price and delivery timing in minutes.",
+  "link15": {
+    "text": "Order on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "See all machines",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text70": "Amir Machinery",
+  "text71": "Genuine agricultural and industrial machinery for Bangladesh. Tractors, generators, dynamos, engines and tillers — inspected, warrantied and delivered to your door.",
+  "text72": "Quick links",
+  "link17": {
+    "text": "Home",
+    "href": "#home",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Categories",
+    "href": "#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Products",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Why Us",
+    "href": "#why-us",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Reviews",
+    "href": "#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "Categories",
+  "link23": {
+    "text": "Tractor",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Generator",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Dynamo",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Diesel Engine",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Gasoline Engine",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Power Tiller",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text74": "Customer support",
+  "link29": {
+    "text": "How to order",
+    "href": "#how-to-order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Delivery information",
+    "href": "#how-to-order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Returns & warranty",
+    "href": "#how-to-order",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Service & spare parts",
+    "href": "#why-us",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Chat with us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "Contact",
+  "text76": "Main Road, Dhaka, Bangladesh",
+  "text77": "Sat–Thu · 9:00 AM – 8:00 PM",
+  "link34": {
+    "text": "sales@amirmachinery.com",
+    "href": "mailto:sales@amirmachinery.com",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text78": "How to order",
+  "text79": "Three steps. No account needed.",
+  "text80": "01",
+  "text81": "Add to bag",
+  "text82": "Pick your machine and the quantity you need.",
+  "text83": "02",
+  "text84": "Fill delivery address",
+  "text85": "Name, phone and delivery zone — saved for next time.",
+  "text86": "03",
+  "text87": "Confirm on WhatsApp",
+  "text88": "We reply with stock confirmation and payment details.",
+  "text89": "2026",
+  "text90": "Amir Machinery",
+  "text91": ". All rights reserved.",
+  "text92": "Cash on Delivery · Order confirmed manually on WhatsApp",
+  "text93": "Your Bag",
+  "text94": "0 items",
+  "text95": "Subtotal",
+  "text96": "৳ 0",
+  "text97": "Delivery charge is added at checkout",
+  "link35": {
+    "text": "Proceed to Checkout",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Continue shopping"
+}

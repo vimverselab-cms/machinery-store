@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Portable generator illustration">
+  <defs>
+    <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b5662"/>
+      <stop offset="1" stop-color="#171d23"/>
+    </linearGradient>
+    <linearGradient id="ga" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#e2540a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="266" rx="122" ry="14" fill="#000" opacity="0.35"/>
+  <path d="M126 158V108q0-14 14-14h120q14 0 14 14v50" fill="none" stroke="#46515c" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="138" cy="244" r="17" fill="#0f1317" stroke="#333c46" stroke-width="6"/>
+  <circle cx="262" cy="244" r="17" fill="#0f1317" stroke="#333c46" stroke-width="6"/>
+  <rect x="104" y="122" width="192" height="122" rx="14" fill="url(#gb)" stroke="#59646f" stroke-width="2"/>
+  <rect x="104" y="156" width="192" height="10" fill="url(#ga)"/>
+  <g fill="#13191f">
+    <rect x="122" y="180" width="10" height="44" rx="5"/>
+    <rect x="140" y="180" width="10" height="44" rx="5"/>
+    <rect x="158" y="180" width="10" height="44" rx="5"/>
+  </g>
+  <rect x="196" y="176" width="84" height="50" rx="8" fill="#0e1418" stroke="#3e4953"/>
+  <rect x="206" y="186" width="44" height="18" rx="3" fill="#1b3b46"/>
+  <path d="M210 195h8l4-6 5 12 4-6h11" stroke="#65e0ff" stroke-width="2" fill="none" opacity="0.9"/>
+  <circle cx="266" cy="192" r="5" fill="#ff6b1a"/>
+  <circle cx="266" cy="208" r="5" fill="#ffb020"/>
+  <rect x="204" y="212" width="30" height="8" rx="4" fill="#2c3a45"/>
+  <rect x="176" y="112" width="38" height="12" rx="5" fill="#2f3942"/>
+  <rect x="186" y="104" width="18" height="10" rx="4" fill="#4c5762"/>
+  <rect x="276" y="86" width="10" height="40" rx="5" fill="#4b5661"/>
+  <rect x="270" y="80" width="22" height="8" rx="4" fill="#5d6873"/>
+</svg>

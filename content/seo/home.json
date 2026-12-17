@@ -1,0 +1,26 @@
+{
+  "title": "Amir Machinery — Tractors, Generators, Dynamos & Engines",
+  "description": "Genuine tractors, generators, dynamos, diesel and petrol engines, and power tillers. Inspected, warrantied and delivered anywhere in Bangladesh. Order on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#08090b\">"
+  ]
+}

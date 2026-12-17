@@ -1,0 +1,26 @@
+{
+  "title": "Checkout — Amir Machinery",
+  "description": "Confirm your machinery order and send it to Amir Machinery on WhatsApp. Cash on delivery available across Bangladesh.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#08090b\">"
+  ]
+}

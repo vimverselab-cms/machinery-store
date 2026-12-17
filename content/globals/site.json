@@ -1,0 +1,16 @@
+{
+  "name": "Amir Machinery",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Amir Machinery",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

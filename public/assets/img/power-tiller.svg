@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Power tiller illustration">
+  <defs>
+    <linearGradient id="wb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9b52"/>
+      <stop offset="1" stop-color="#d64f08"/>
+    </linearGradient>
+    <linearGradient id="wm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d6874"/>
+      <stop offset="1" stop-color="#222a31"/>
+    </linearGradient>
+    <radialGradient id="wh" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#7e8994"/>
+      <stop offset="1" stop-color="#262e36"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="210" cy="262" rx="138" ry="14" fill="#000" opacity="0.35"/>
+  <path d="M172 148 L74 70" fill="none" stroke="#4c5762" stroke-width="9" stroke-linecap="round"/>
+  <path d="M178 162 L86 100" fill="none" stroke="#3f4953" stroke-width="9" stroke-linecap="round"/>
+  <rect x="52" y="52" width="40" height="16" rx="7" fill="#ff8a3d" transform="rotate(38 72 60)"/>
+  <rect x="66" y="86" width="36" height="15" rx="7" fill="#e2540a" transform="rotate(31 84 94)"/>
+  <circle cx="150" cy="222" r="26" fill="#0f1317" stroke="#39434d" stroke-width="7"/>
+  <circle cx="150" cy="222" r="9" fill="url(#wh)"/>
+  <rect x="160" y="128" width="110" height="74" rx="10" fill="url(#wb)" stroke="#ffab6b" stroke-width="2"/>
+  <g stroke="#141a20" stroke-width="5" opacity="0.5">
+    <path d="M174 142h84M174 156h84M174 170h84M174 184h84"/>
+  </g>
+  <rect x="178" y="108" width="76" height="28" rx="12" fill="url(#wm)" stroke="#697480" stroke-width="2"/>
+  <rect x="266" y="140" width="12" height="34" rx="5" fill="#3d474f"/>
+  <path d="M266 174h18" stroke="#4c5762" stroke-width="8" stroke-linecap="round"/>
+  <path d="M246 202 L268 202" stroke="#2b333b" stroke-width="10"/>
+  <circle cx="276" cy="214" r="40" fill="#151b21" stroke="#39434d" stroke-width="8"/>
+  <g fill="#697480">
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(0 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(36 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(72 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(108 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(144 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(180 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(216 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(252 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(288 276 214)"/>
+    <rect x="272" y="158" width="8" height="20" rx="3" transform="rotate(324 276 214)"/>
+  </g>
+  <circle cx="276" cy="214" r="15" fill="url(#wh)" stroke="#697480" stroke-width="3"/>
+  <circle cx="276" cy="214" r="5" fill="#151b21"/>
+  <path d="M174 208h84" stroke="#2b333b" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="196" cy="120" r="5" fill="#ffd36b"/>
+</svg>

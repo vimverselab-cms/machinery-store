@@ -1,0 +1,246 @@
+---
+// Migrated from checkout.html. Texts, links and images live in content/data/checkout.json.
+import data from '../../content/data/checkout.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/checkout.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {},
+    bodyAttrs: {"class":"checkout-page"},
+    styles: ["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="https://unpkg.com/lucide@latest"></script>
+  </Fragment>
+
+  <div class="bg-scene bg-scene-light" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+  </div>
+
+  <header class="site-nav checkout-nav" id="siteNav">
+    <div class="container nav-inner">
+      <a href="/" class="brand" aria-label="Amir Machinery home">
+        <span class="brand-mark"><i data-lucide="cog"></i></span>
+        <span data-brand="" {...cms.field('text1', 'text', { class: "brand-text" })}>{cms.text('text1')}</span>
+      </a>
+      <div class="nav-actions">
+        <a href="#" class="nav-wa js-wa" target="_blank" rel="noopener">
+          <i data-lucide="message-circle"></i>
+          <span {...cms.field('text2', 'text', { class: "nav-wa-text" })}>{cms.text('text2')}</span>
+        </a>
+        <a href="/" class="icon-btn bag-btn" aria-label="Back to shopping bag">
+          <i data-lucide="shopping-bag"></i>
+          <span id="cartBadge" {...cms.field('text3', 'text', { class: "bag-badge" })}>{cms.text('text3')}</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container checkout-main">
+    <div class="checkout-head">
+      <a {...cms.field('link1', 'link', { class: "back-link" })}><i data-lucide="arrow-left"></i> <span data-cms-text>{cms.text('link1.text')}</span></a>
+      <h1 {...cms.field('text4', 'text')}>{cms.text('text4')}</h1>
+      <p {...cms.field('text5', 'text')}>{cms.text('text5')}</p>
+      <ol class="steps" aria-label="Checkout progress">
+        <li class="done"><span {...cms.field('text6', 'text')}>{cms.text('text6')}</span> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></li>
+        <li class="active"><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span> <span {...cms.field('text9', 'text')}>{cms.text('text9')}</span></li>
+        <li><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span> <span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></li>
+      </ol>
+    </div>
+
+    <div class="checkout-grid" id="checkoutGrid">
+      <form class="panel address-panel" id="checkoutForm" novalidate="">
+        <div class="saved-banner" id="savedBanner" hidden="">
+          <span class="saved-icon"><i data-lucide="map-pin"></i></span>
+          <div class="saved-copy">
+            <strong {...cms.field('text12', 'text')}>{cms.text('text12')}</strong>
+            <p {...cms.field('text13', 'text')}>{cms.text('text13')}</p>
+          </div>
+          <button type="button" id="editAddress" {...cms.field('text14', 'text', { class: "link-btn" })}>{cms.text('text14')}</button>
+          <button type="button" id="clearAddress" {...cms.field('text15', 'text', { class: "link-btn danger" })}>{cms.text('text15')}</button>
+        </div>
+
+        <h2 class="panel-title"><i data-lucide="map-pin"></i> <span {...cms.field('text16', 'text')}>{cms.text('text16')}</span></h2>
+
+        <div class="field" id="field-name">
+          <label for="fullName"><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span> <span class="req">*</span></label>
+          <div class="input-wrap">
+            <i data-lucide="user"></i>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="e.g. Rahim Uddin" required="" />
+          </div>
+          <p class="field-error" id="err-name" role="alert"></p>
+        </div>
+
+        <div class="field" id="field-phone">
+          <label for="phone"><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span> <span class="req">*</span></label>
+          <div class="input-wrap">
+            <i data-lucide="phone"></i>
+            <input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="01XXXXXXXXX" required="" />
+          </div>
+          <p {...cms.field('text19', 'text', { class: "field-hint" })}>{cms.text('text19')}</p>
+          <p class="field-error" id="err-phone" role="alert"></p>
+        </div>
+
+        <div class="field" id="field-district">
+          <label for="district"><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span> <span class="req">*</span></label>
+          <div class="input-wrap select-wrap">
+            <i data-lucide="map"></i>
+            <select id="district" name="district" required="">
+              <option value="" {...cms.field('text21', 'text')}>{cms.text('text21')}</option>
+              <optgroup label="Dhaka Division">
+                <option {...cms.field('text22', 'text')}>{cms.text('text22')}</option><option {...cms.field('text23', 'text')}>{cms.text('text23')}</option><option {...cms.field('text24', 'text')}>{cms.text('text24')}</option><option {...cms.field('text25', 'text')}>{cms.text('text25')}</option><option {...cms.field('text26', 'text')}>{cms.text('text26')}</option><option {...cms.field('text27', 'text')}>{cms.text('text27')}</option><option {...cms.field('text28', 'text')}>{cms.text('text28')}</option><option {...cms.field('text29', 'text')}>{cms.text('text29')}</option><option {...cms.field('text30', 'text')}>{cms.text('text30')}</option><option {...cms.field('text31', 'text')}>{cms.text('text31')}</option><option {...cms.field('text32', 'text')}>{cms.text('text32')}</option><option {...cms.field('text33', 'text')}>{cms.text('text33')}</option><option {...cms.field('text34', 'text')}>{cms.text('text34')}</option>
+              </optgroup>
+              <optgroup label="Chattogram Division">
+                <option {...cms.field('text35', 'text')}>{cms.text('text35')}</option><option {...cms.field('text36', 'text')}>{cms.text('text36')}</option><option {...cms.field('text37', 'text')}>{cms.text('text37')}</option><option {...cms.field('text38', 'text')}>{cms.text('text38')}</option><option {...cms.field('text39', 'text')}>{cms.text('text39')}</option><option {...cms.field('text40', 'text')}>{cms.text('text40')}</option><option {...cms.field('text41', 'text')}>{cms.text('text41')}</option><option {...cms.field('text42', 'text')}>{cms.text('text42')}</option><option {...cms.field('text43', 'text')}>{cms.text('text43')}</option><option {...cms.field('text44', 'text')}>{cms.text('text44')}</option><option {...cms.field('text45', 'text')}>{cms.text('text45')}</option>
+              </optgroup>
+              <optgroup label="Rajshahi Division">
+                <option {...cms.field('text46', 'text')}>{cms.text('text46')}</option><option {...cms.field('text47', 'text')}>{cms.text('text47')}</option><option {...cms.field('text48', 'text')}>{cms.text('text48')}</option><option {...cms.field('text49', 'text')}>{cms.text('text49')}</option><option {...cms.field('text50', 'text')}>{cms.text('text50')}</option><option {...cms.field('text51', 'text')}>{cms.text('text51')}</option><option {...cms.field('text52', 'text')}>{cms.text('text52')}</option><option {...cms.field('text53', 'text')}>{cms.text('text53')}</option>
+              </optgroup>
+              <optgroup label="Khulna Division">
+                <option {...cms.field('text54', 'text')}>{cms.text('text54')}</option><option {...cms.field('text55', 'text')}>{cms.text('text55')}</option><option {...cms.field('text56', 'text')}>{cms.text('text56')}</option><option {...cms.field('text57', 'text')}>{cms.text('text57')}</option><option {...cms.field('text58', 'text')}>{cms.text('text58')}</option><option {...cms.field('text59', 'text')}>{cms.text('text59')}</option><option {...cms.field('text60', 'text')}>{cms.text('text60')}</option><option {...cms.field('text61', 'text')}>{cms.text('text61')}</option><option {...cms.field('text62', 'text')}>{cms.text('text62')}</option><option {...cms.field('text63', 'text')}>{cms.text('text63')}</option>
+              </optgroup>
+              <optgroup label="Barishal Division">
+                <option {...cms.field('text64', 'text')}>{cms.text('text64')}</option><option {...cms.field('text65', 'text')}>{cms.text('text65')}</option><option {...cms.field('text66', 'text')}>{cms.text('text66')}</option><option {...cms.field('text67', 'text')}>{cms.text('text67')}</option><option {...cms.field('text68', 'text')}>{cms.text('text68')}</option><option {...cms.field('text69', 'text')}>{cms.text('text69')}</option>
+              </optgroup>
+              <optgroup label="Sylhet Division">
+                <option {...cms.field('text70', 'text')}>{cms.text('text70')}</option><option {...cms.field('text71', 'text')}>{cms.text('text71')}</option><option {...cms.field('text72', 'text')}>{cms.text('text72')}</option><option {...cms.field('text73', 'text')}>{cms.text('text73')}</option>
+              </optgroup>
+              <optgroup label="Rangpur Division">
+                <option {...cms.field('text74', 'text')}>{cms.text('text74')}</option><option {...cms.field('text75', 'text')}>{cms.text('text75')}</option><option {...cms.field('text76', 'text')}>{cms.text('text76')}</option><option {...cms.field('text77', 'text')}>{cms.text('text77')}</option><option {...cms.field('text78', 'text')}>{cms.text('text78')}</option><option {...cms.field('text79', 'text')}>{cms.text('text79')}</option><option {...cms.field('text80', 'text')}>{cms.text('text80')}</option><option {...cms.field('text81', 'text')}>{cms.text('text81')}</option>
+              </optgroup>
+              <optgroup label="Mymensingh Division">
+                <option {...cms.field('text82', 'text')}>{cms.text('text82')}</option><option {...cms.field('text83', 'text')}>{cms.text('text83')}</option><option {...cms.field('text84', 'text')}>{cms.text('text84')}</option><option {...cms.field('text85', 'text')}>{cms.text('text85')}</option>
+              </optgroup>
+            </select>
+            <i data-lucide="chevron-down" class="select-caret"></i>
+          </div>
+          <p class="field-error" id="err-district" role="alert"></p>
+        </div>
+
+        <div class="field" id="field-address">
+          <label for="address"><span {...cms.field('text86', 'text')}>{cms.text('text86')}</span> <span class="req">*</span></label>
+          <div class="input-wrap textarea-wrap">
+            <i data-lucide="home"></i>
+            <textarea id="address" name="address" rows="3" autocomplete="street-address" placeholder="House / road / village, upazila, district" required=""></textarea>
+          </div>
+          <p class="field-error" id="err-address" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="note"><span {...cms.field('text87', 'text')}>{cms.text('text87')}</span> <span {...cms.field('text88', 'text', { class: "optional" })}>{cms.text('text88')}</span></label>
+          <div class="input-wrap textarea-wrap">
+            <i data-lucide="pencil-line"></i>
+            <textarea id="note" name="note" rows="2" placeholder="Delivery instructions, preferred time, attachments…"></textarea>
+          </div>
+        </div>
+
+        <fieldset class="zone-field">
+          <legend {...cms.field('text89', 'text')}>{cms.text('text89')}</legend>
+          <div class="zone-options">
+            <label class="zone-card">
+              <input type="radio" name="zone" value="insideDhaka" checked="" />
+              <span class="zone-inner">
+                <span class="zone-top"><i data-lucide="building-2"></i><strong {...cms.field('text90', 'text')}>{cms.text('text90')}</strong></span>
+                <span class="zone-price" data-zone-price="insideDhaka"></span>
+                <span {...cms.field('text91', 'text', { class: "zone-note" })}>{cms.text('text91')}</span>
+                <span class="zone-check"><i data-lucide="check"></i></span>
+              </span>
+            </label>
+            <label class="zone-card">
+              <input type="radio" name="zone" value="outsideDhaka" />
+              <span class="zone-inner">
+                <span class="zone-top"><i data-lucide="truck"></i><strong {...cms.field('text92', 'text')}>{cms.text('text92')}</strong></span>
+                <span class="zone-price" data-zone-price="outsideDhaka"></span>
+                <span {...cms.field('text93', 'text', { class: "zone-note" })}>{cms.text('text93')}</span>
+                <span class="zone-check"><i data-lucide="check"></i></span>
+              </span>
+            </label>
+          </div>
+          <p class="field-error" id="err-zone" role="alert"></p>
+        </fieldset>
+
+        <button class="btn btn-primary btn-block btn-lg" type="submit" id="placeOrder">
+          <i data-lucide="message-circle"></i> <span {...cms.field('text94', 'text')}>{cms.text('text94')}</span> </button>
+        <p class="form-foot"><i data-lucide="shield-check"></i> <span {...cms.field('text95', 'text')}>{cms.text('text95')}</span></p>
+      </form>
+
+      <aside class="panel summary-panel" aria-label="Order summary">
+        <div class="summary-head">
+          <h2 class="panel-title"><i data-lucide="receipt-text"></i> <span {...cms.field('text96', 'text')}>{cms.text('text96')}</span></h2>
+          <span id="summaryCount" {...cms.field('text97', 'text', { class: "summary-count" })}>{cms.text('text97')}</span>
+        </div>
+
+        <div class="summary-items" id="summaryItems"></div>
+
+        <div class="summary-lines">
+          <div><span {...cms.field('text98', 'text')}>{cms.text('text98')}</span><strong id="summarySubtotal" {...cms.field('text99', 'text')}>{cms.text('text99')}</strong></div>
+          <div><span><span {...cms.field('text100', 'text')}>{cms.text('text100')}</span> <small id="deliveryZoneLabel" {...cms.field('text101', 'text')}>{cms.text('text101')}</small></span><strong id="summaryDelivery" {...cms.field('text102', 'text')}>{cms.text('text102')}</strong></div>
+        </div>
+        <div class="summary-total"><span {...cms.field('text103', 'text')}>{cms.text('text103')}</span><strong id="summaryTotal" {...cms.field('text104', 'text')}>{cms.text('text104')}</strong></div>
+
+        <div class="summary-trust">
+          <span><i data-lucide="banknote"></i> <span {...cms.field('text105', 'text')}>{cms.text('text105')}</span></span>
+          <span><i data-lucide="shield-check"></i> <span {...cms.field('text106', 'text')}>{cms.text('text106')}</span></span>
+        </div>
+
+        <a {...cms.field('link2', 'link', { class: "summary-back" })}><i data-lucide="arrow-left"></i> <span data-cms-text>{cms.text('link2.text')}</span></a>
+      </aside>
+    </div>
+
+    <section class="empty-state checkout-empty" id="emptyCart" hidden="">
+      <span class="empty-icon"><i data-lucide="shopping-bag"></i></span>
+      <h2 {...cms.field('text107', 'text')}>{cms.text('text107')}</h2>
+      <p {...cms.field('text108', 'text')}>{cms.text('text108')}</p>
+      <a {...cms.field('link3', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link3.text')}</span> <i data-lucide="arrow-right"></i></a>
+    </section>
+  </main>
+
+  <section class="success-screen" id="successScreen" hidden="">
+    <div class="success-card">
+      <span class="success-icon"><i data-lucide="check"></i></span>
+      <span class="eyebrow"><i data-lucide="sparkles"></i> <span {...cms.field('text109', 'text')}>{cms.text('text109')}</span></span>
+      <h2 {...cms.field('text110', 'text')}>{cms.text('text110')}</h2>
+      <p><span {...cms.field('text111', 'text')}>{cms.text('text111')}</span> <strong {...cms.field('text112', 'text')}>{cms.text('text112')}</strong><span {...cms.field('text113', 'text')}>{cms.text('text113')}</span></p>
+      <div class="success-meta">
+        <div><span {...cms.field('text114', 'text')}>{cms.text('text114')}</span><strong id="successTime">—</strong></div>
+        <div><span {...cms.field('text115', 'text')}>{cms.text('text115')}</span><strong id="successTotal">—</strong></div>
+      </div>
+      <div class="success-actions">
+        <a {...cms.field('link4', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+        <button class="btn btn-ghost" id="resendWhatsApp"><i data-lucide="message-circle"></i> <span {...cms.field('text116', 'text')}>{cms.text('text116')}</span></button>
+      </div>
+      <p class="success-note"><i data-lucide="map-pin"></i> <span {...cms.field('text117', 'text')}>{cms.text('text117')}</span></p>
+    </div>
+  </section>
+
+  <footer class="checkout-footer">
+    <div class="container">
+      <p>© <span id="year" {...cms.field('text118', 'text')}>{cms.text('text118')}</span> <span data-brand="" {...cms.field('text119', 'text')}>{cms.text('text119')}</span><span {...cms.field('text120', 'text')}>{cms.text('text120')}</span></p>
+      <p><i data-lucide="banknote"></i> <span {...cms.field('text121', 'text')}>{cms.text('text121')}</span></p>
+    </div>
+  </footer>
+
+  <a href="#" class="fab fab-wa js-wa" aria-label="Order on WhatsApp" target="_blank" rel="noopener">
+    <i data-lucide="message-circle"></i>
+  </a>
+
+  <div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+  <script is:inline src="/assets/js/config.js"></script>
+  <script is:inline src="/assets/js/products.js"></script>
+  <script is:inline src="/assets/js/cart.js"></script>
+  <script is:inline src="/assets/js/checkout.js"></script>
+
+
+
+</BaseLayout>
